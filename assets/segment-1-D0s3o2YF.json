@@ -192,12 +192,7 @@
         "piece": 2
       },
       "branch": "ramp-in",
-      "lanes": [
-        [
-          "r0",
-          "a"
-        ]
-      ]
+      "lanes": [["r0", "a0"], ["r1", "a1"]]
     },
     {
       "id": "diverge-1",
@@ -208,12 +203,7 @@
         "piece": 7
       },
       "branch": "ramp-out-1",
-      "lanes": [
-        [
-          "x",
-          "r0"
-        ]
-      ],
+      "lanes": [["x0", "r0"], ["x1", "r1"]],
       "exitRatio": 0.25
     }
   ],

@@ -73,10 +73,10 @@
     }
   ],
   "connections": [
-    { "id": "merge-1", "kind": "merge", "node": "merge-1", "main": { "edge": "main", "piece": 2 }, "branch": "ramp-in", "lanes": [["r0", "a"]] },
-    { "id": "diverge-0", "kind": "diverge", "node": "diverge-0", "main": { "edge": "main", "piece": 4 }, "branch": "ramp-out-0", "lanes": [["x", "r0"]], "exitRatio": 0.15 },
-    { "id": "diverge-1", "kind": "diverge", "node": "diverge-1", "main": { "edge": "main", "piece": 7 }, "branch": "ramp-out-1", "lanes": [["x", "r0"]], "exitRatio": 0.25 },
-    { "id": "diverge-2", "kind": "diverge", "node": "diverge-2", "main": { "edge": "main", "piece": 10 }, "branch": "ramp-out-2", "lanes": [["x", "r0"]], "exitRatio": 0.15 }
+    { "id": "merge-1", "kind": "merge", "node": "merge-1", "main": { "edge": "main", "piece": 2 }, "branch": "ramp-in", "lanes": [["r0", "a0"], ["r1", "a1"]] },
+    { "id": "diverge-0", "kind": "diverge", "node": "diverge-0", "main": { "edge": "main", "piece": 4 }, "branch": "ramp-out-0", "lanes": [["x0", "r0"], ["x1", "r1"]], "exitRatio": 0.15 },
+    { "id": "diverge-1", "kind": "diverge", "node": "diverge-1", "main": { "edge": "main", "piece": 7 }, "branch": "ramp-out-1", "lanes": [["x0", "r0"], ["x1", "r1"]], "exitRatio": 0.25 },
+    { "id": "diverge-2", "kind": "diverge", "node": "diverge-2", "main": { "edge": "main", "piece": 10 }, "branch": "ramp-out-2", "lanes": [["x0", "r0"], ["x1", "r1"]], "exitRatio": 0.15 }
   ],
   "route": ["ramp-in", "main", "ramp-out-1"],
   "checkpoints": []
